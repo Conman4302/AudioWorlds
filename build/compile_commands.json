@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/mnt/c/Users/conno/OneDrive/Desktop/VS Code projects/AudioWorlds/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/AudioWorlds.dir/src/main.cpp.o -c \"/mnt/c/Users/conno/OneDrive/Desktop/VS Code projects/AudioWorlds/src/main.cpp\"",
+  "file": "/mnt/c/Users/conno/OneDrive/Desktop/VS Code projects/AudioWorlds/src/main.cpp"
+},
+{
+  "directory": "/mnt/c/Users/conno/OneDrive/Desktop/VS Code projects/AudioWorlds/build",
+  "command": "/usr/bin/cc   -g -o CMakeFiles/AudioWorlds.dir/src/glad.c.o -c \"/mnt/c/Users/conno/OneDrive/Desktop/VS Code projects/AudioWorlds/src/glad.c\"",
+  "file": "/mnt/c/Users/conno/OneDrive/Desktop/VS Code projects/AudioWorlds/src/glad.c"
+}
+]

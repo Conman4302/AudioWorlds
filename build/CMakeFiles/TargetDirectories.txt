@@ -1,0 +1,3 @@
+/mnt/c/Users/conno/OneDrive/Desktop/VS Code projects/AudioWorlds/build/CMakeFiles/AudioWorlds.dir
+/mnt/c/Users/conno/OneDrive/Desktop/VS Code projects/AudioWorlds/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/conno/OneDrive/Desktop/VS Code projects/AudioWorlds/build/CMakeFiles/rebuild_cache.dir
